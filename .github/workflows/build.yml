@@ -1,0 +1,44 @@
+name: Build MegaGamma-1
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests-sanitizers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: DSP tests with ASan/UBSan
+        run: |
+          g++ -std=c++20 -O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all \
+            -ISource/DSP Tests/dsp_tests.cpp -o dsp_tests_san
+          ./dsp_tests_san
+
+  windows-vst3:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      # DSP tests run BEFORE the plugin is built.
+      - name: Configure DSP tests
+        run: cmake -S . -B build-tests -DMG1_TESTS_ONLY=ON
+      - name: Build DSP tests
+        run: cmake --build build-tests --config Release
+      - name: Run DSP tests
+        run: ctest --test-dir build-tests -C Release --output-on-failure
+      - name: Configure plugin
+        run: cmake -S . -B build -A x64 -DMG1_BUILD_TESTS=OFF
+      - name: Build VST3
+        run: cmake --build build --config Release --target MegaGamma1_VST3 --parallel
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $v = Get-ChildItem -Recurse -Directory -Filter "MegaGamma-1.vst3" build | Select-Object -First 1
+          Copy-Item $v.FullName dist -Recurse
+          Copy-Item README.md dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MegaGamma-1-1.0.0-win64-vst3
+          path: dist
