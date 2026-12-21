@@ -1,0 +1,22 @@
+# name | lfoWave(0 tri,1 sq,2 rnd) autoTrig(0/1) modTS modFilter glide rate(1..5) | sync ts1Oct(0,-1,-2) ts1Wave(0 saw,1 sq) | detune(-2..2) ts2Oct(+1,0,-1) ts2Wave(0 saw,1 pulse) | sustainIn(0 out,1 in) mode(0 contoured,1 keyed,2 continuous) rise fall | tracking(0 out,1 half,2 full) cutoff peak contoured | mix1 mix2 noise bell poly
+Lead Synthesizer | 0 0 0 0 0 1 | 0 -2 1 | 0 -1 1 | 0 0 0 5 | 2 0 8 10 | 10 10 0 6 0
+Alternate Lead Synthesizer | 0 0 0 0 0 1 | 0 0 0 | 0 1 1 | 1 0 0 0 | 2 8 0 0 | 10 8 0 0 0
+Electric Organ | 0 0 0 3 0 3.7 | 1 0 1 | 0 1 0 | 0 1 0 3 | 1 4 0 6 | 4 10 0 0 9
+Electric Guitar | 0 0 1 0 2 3.8 | 1 -1 0 | 0 1 1 | 1 0 3 4 | 2 6 0 7 | 10 8 0 0 0
+Electric Bass Guitar | 0 0 0 0 0 1 | 0 -2 0 | 0 1 0 | 0 0 0 5 | 2 2 4 6 | 10 0 0 0 0
+Violin | 0 0 1 0 2 4 | 0 0 0 | 0 1 0 | 1 0 4 4 | 0 6 0 10 | 0 5 0 0 0
+Voice | 0 0 1.5 1 6 4 | 1 0 0 | 0 0 0 | 1 0 3 3 | 0 5 5 0 | 10 10 0 0 0
+Clarinet | 0 0 0 0 0 1 | 0 0 1 | 0 1 0 | 1 0 2 2 | 0 6 0 6 | 6 0 0 0 0
+Tuba | 0 0 0 0 0 1 | 0 -2 0 | 0 1 0 | 0 1 3 3 | 0 2 0 8 | 8 0 0 0 0
+Drums | 2 1 5 7 0 3.5 | 0 -1 1 | 0 0 1 | 0 0 0 2 | 0 3 10 0 | 10 10 10 10 10
+Woodblocks | 2 1 0 4 0 3.5 | 1 -1 1 | 0 -1 1 | 0 0 0 1 | 2 5 10 0 | 0 0 0 10 0
+Steel Drums | 0 0 0 0 0 1 | 0 0 0 | 0 -1 1 | 0 1 0 5 | 0 1 6 6 | 0 10 0 0 10
+Birds | 2 1 0 7 0 4 | 0 0 0 | 0 1 0 | 0 0 2 2 | 0 3 10 6 | 0 0 0 0 0
+Storm | 0 0 0 7 0 1 | 0 0 0 | 0 1 0 | 1 2 0 0 | 0 5 6 0 | 0 0 6 0 0
+Footsteps | 1 1 0 7 0 3 | 0 0 0 | 0 1 0 | 0 0 0 1 | 0 3 0 3 | 0 0 10 0 2
+Laser | 0 0 10 0 0 4 | 0 -1 1 | 0 1 1 | 0 0 0 6 | 0 6 0 7 | 10 10 0 0 0
+Satellite | 0 0 10 0 0 4 | 0 0 1 | -1 1 1 | 0 0 0 4 | 0 6 3 8 | 10 10 0 0 0
+Talking Robots | 2 0 10 10 6 4.3 | 0 -2 0 | 0 1 0 | 1 1 0 0 | 2 5 8 0 | 6 6 6 10 6
+Clocktower | 0 0 0 2 0 4.7 | 0 -1 1 | -2 1 1 | 0 0 0 7 | 2 2 0 5.5 | 4 10 0 10 0
+Old Car | 0 0 0 0 0 4 | 0 0 0 | 0 1 0 | 0 0 1.5 3 | 0 4 0 4 | 0 0 10 0 0
+Helicopter | 0 0 10 10 0 4 | 0 -2 0 | 0 1 0 | 1 0 0 0 | 0 5 3 0 | 0 0 10 10 10
